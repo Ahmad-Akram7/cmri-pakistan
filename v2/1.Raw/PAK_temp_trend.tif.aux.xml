@@ -1,0 +1,13 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>temp_trend</Description>
+    <Metadata>
+      <MDI key="STATISTICS_APPROXIMATE">YES</MDI>
+      <MDI key="STATISTICS_MINIMUM">-0.37963786155756</MDI>
+      <MDI key="STATISTICS_MAXIMUM">0.38999597542148</MDI>
+      <MDI key="STATISTICS_MEAN">-0.069649225410957</MDI>
+      <MDI key="STATISTICS_STDDEV">0.040889261693036</MDI>
+      <MDI key="STATISTICS_VALID_PERCENT">89.19</MDI>
+    </Metadata>
+  </PAMRasterBand>
+</PAMDataset>

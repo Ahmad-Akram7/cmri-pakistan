@@ -1,0 +1,5 @@
+,Hazard,Exposure,Vulnerability,CMRI
+Hazard,1.0,0.0363,-0.2515,0.2943
+Exposure,0.0363,1.0,-0.0381,0.7283
+Vulnerability,-0.2515,-0.0381,1.0,0.5153
+CMRI,0.2943,0.7283,0.5153,1.0

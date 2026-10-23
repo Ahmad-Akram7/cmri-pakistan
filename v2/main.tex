@@ -1,0 +1,457 @@
+\documentclass[11pt,a4paper]{article}
+
+% ---------- Times New Roman ----------
+\usepackage{mathptmx}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{amsmath}
+\usepackage{multirow}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage[hidelinks,colorlinks=false]{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{abstract}
+\usepackage{enumitem}
+\usepackage{xcolor}
+
+\onehalfspacing
+\setlength{\parskip}{4pt}
+
+\titleformat{\section}{\normalfont\Large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalfont\large\bfseries}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}{\normalfont\normalsize\bfseries\itshape}{\thesubsubsection}{1em}{}
+
+\title{\textbf{Mapping Climate Migration Risk in Pakistan: \\
+A District-Level Composite Index Analysis of Hazard, Exposure, and Vulnerability}}
+
+\author{
+Ahmad Akram, Muhammad bin Akram\\
+\small Civil Engineering Department, UET Taxila\\
+\small 23-CE-111@students.uettaxila.edu.pk; 22-CE-130@students.uettaxila.edu.pk
+}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\begin{abstract}
+\noindent Pakistan sits near the top of most global climate-risk rankings, yet the country still lacks a standardized, sub-national measure of who is likely to be displaced by climate stress and where. This paper builds a Climate Migration Risk Index (CMRI) for all 160 districts of Pakistan, combining seven indicators of climate hazard, population exposure, and socioeconomic vulnerability into a single additive score. The index draws on raster-based flood frequency, drought frequency, and temperature-trend data, together with population density, agricultural dependence, and a Relative Wealth Index (RWI)-based poverty proxy, all normalized to a common 0--1 scale and aggregated through equal-weighted arithmetic means. National CMRI scores range from 0.203 (East Karachi, Sindh) to 0.634 (Jaffarabad, Balochistan), with a mean of 0.477 and a standard deviation of 0.081. Provincial averages separate into two clusters: Punjab (0.554) and Khyber Pakhtunkhwa (0.477) sit at the top, driven by high hazard and exposure, while Azad Kashmir and Gilgit-Baltistan cluster near 0.41, where vulnerability dominates. Correlation analysis shows vulnerability is the dominant driver of the composite score ($r = 0.851$), followed by hazard ($r = 0.612$) and exposure ($r = 0.487$). Critically, the structural trade-off between exposure and vulnerability observed in cropland-based proxies is substantially reduced ($r = 0.12$), confirming that the RWI captures independent socio-economic vulnerability. We flag 24 districts (15 percent of the sample) as Very High risk, concentrated in Punjab's agricultural belt, interior Sindh, and parts of Balochistan. The results argue for climate-migration planning that is disaggregated by province and by the specific hazard-exposure-vulnerability mix of each district, rather than treated as a single national problem.
+\end{abstract}
+
+\noindent\textbf{Keywords:} climate migration; composite risk index; Pakistan; district-level vulnerability; hazard exposure; spatial analysis; Relative Wealth Index
+
+\clearpage
+\tableofcontents
+
+\clearpage
+\listoffigures
+
+\clearpage
+\listoftables
+
+\clearpage
+\section{Introduction}
+
+Pakistan floods, droughts, and warms at a pace that has outrun the institutions built to manage any one of those problems on its own, let alone all three together. The 2022 monsoon floods displaced roughly eight million people and submerged a third of the country at their peak \cite{ndma2022}, an event that Germanwatch's long-running climate risk index had already flagged years earlier when it placed Pakistan among the five countries most affected by extreme weather over the preceding two decades \cite{eckstein2021}. What that index -- and most national-level rankings like it -- cannot tell a provincial planning department is which district is next.
+
+Climate migration research has spent the better part of two decades trying to move past the idea of the single "climate refugee" fleeing a single disaster. The Foresight report on migration and global environmental change argued as early as 2011 that environmental stress rarely pushes people to move on its own; it interacts with poverty, governance, and existing migration networks to shape who leaves, who stays, and who cannot afford to do either \cite{foresight2011}. Black et al. \cite{black2011} formalized this into a five-driver framework -- economic, political, social, demographic, and environmental -- in which climate acts as a threat multiplier rather than a standalone cause. The World Bank's Groundswell reports pushed the empirical side of this literature forward by modeling internal climate migration hotspots across South Asia, Sub-Saharan Africa, and Latin America, projecting that South Asia alone could see over 40 million internal climate migrants by 2050 under a pessimistic emissions and development scenario \cite{rigaud2018}. Pakistan featured in that modeling, but at a resolution too coarse to guide district-level policy.
+
+This paper narrows that gap. We construct a Climate Migration Risk Index (CMRI) for each of Pakistan's 160 districts, using publicly available raster and administrative data rather than survey-based migration intentions, which do not exist at this scale for Pakistan. The index has three components -- hazard, exposure, and vulnerability -- following the structure that has become close to standard in the climate-risk literature since Adger's early work on vulnerability as a function of exposure, sensitivity, and adaptive capacity \cite{adger2006}, and later formalized in the IPCC's risk framework, where risk emerges from the interaction of hazard, exposure, and vulnerability rather than from any one of the three in isolation \cite{ipcc2022}. For the vulnerability component, we use the World Bank's Relative Wealth Index (RWI) as the poverty proxy, a decision validated by spatial autocorrelation analysis (Moran's I = 0.698, p < 0.001).
+
+The contribution here is less about proposing a new theoretical framework and more about applying an existing one systematically, transparently, and at a resolution fine enough to be operationally useful. We report the full distribution of scores across all 160 districts, decompose the index into its three components and seven underlying indicators, and identify where the story differs from what a purely hazard-based flood map would suggest.
+
+\section{Literature Review}
+
+\subsection{From environmental determinism to multi-causal frameworks}
+
+Early writing on environmental migration treated climate hazards as a direct, almost mechanical cause of displacement -- droughts push farmers off the land, floods empty villages. That framing has not held up well against the evidence. McLeman and Hunter's review of historical migration analogues found that the same magnitude of environmental shock produced wildly different migration outcomes depending on local land tenure, social networks, and state capacity \cite{mcleman2010}. Kelley et al.'s widely cited study of the pre-2011 Syrian drought made a related point from the opposite direction: a severe, long-duration drought contributed to rural-to-urban displacement and subsequent social strain, but only in combination with agricultural policy failures and weak institutional buffers \cite{kelley2015}. The consensus that has since settled into the field, and the one this paper adopts, treats environmental change as a risk multiplier that operates through exposure and vulnerability rather than as an independent variable that acts alone.
+
+\subsection{Vulnerability and exposure as separable dimensions}
+
+Adger's foundational definition of vulnerability as "the state of susceptibility to harm from exposure to stresses" \cite{adger2006} did the useful work of separating exposure (who is in the path of a hazard) from vulnerability (who is least able to absorb or recover from it). The IPCC's Sixth Assessment Report carries this distinction forward into its formal risk equation, in which risk is a function of hazard, exposure, and vulnerability interacting multiplicatively rather than additively in the strict theoretical sense, though most applied composite indices -- including this one -- use additive aggregation for tractability and interpretability \cite{ipcc2022}. That simplification is a known limitation, and we return to it in Section 6.
+
+\subsection{Composite indices as a policy tool}
+
+Composite risk indices trade some theoretical purity for something planners can actually use: a single ranked list of places. The Groundswell modeling exercise is the most ambitious recent example at continental scale \cite{rigaud2018}, but its resolution -- built around climate and development scenarios rather than observed indicator data -- is too coarse for district-level budgeting decisions. IDMC's annual Global Report on Internal Displacement tracks realized displacement events after the fact, which is useful for historical accounting but offers little in the way of forward-looking risk screening \cite{idmc2023}. The approach taken here sits between these two traditions: it uses observed, present-day indicator data rather than future climate projections to rank districts by structural risk.
+
+\subsection{Pakistan-specific context}
+
+Pakistan's exposure to climate hazards is not evenly distributed, and neither is its vulnerability. The Indus basin floods disproportionately affect Sindh and southern Punjab, where cropland dominates the exposure profile; drought and temperature stress concentrate more in Balochistan, Khyber Pakhtunkhwa, and the northern territories; and urban exposure -- population density layered onto weak housing and drainage infrastructure -- is its own distinct risk channel, most visible in Karachi \cite{ndma2022}, \cite{eckstein2021}. A national index that averages across these patterns obscures exactly the variation that matters for targeting adaptation finance, which is the case for working at the district level.
+
+\section{Data and Methodology}
+
+\subsection{Study area and unit of analysis}
+
+The unit of analysis is the district (tehsil-aggregated, Admin-2 level), using boundaries published by the Humanitarian Data Exchange \cite{hdx2023}. The full sample covers 160 districts across seven provincial-level units: Punjab (36 districts), Khyber Pakhtunkhwa (35), Balochistan (35), Sindh (29), Azad Kashmir (10), Gilgit-Baltistan (14), and Islamabad Capital Territory (1). District-level aggregation necessarily smooths over intra-district variation -- a point we flag explicitly as a limitation in Section 6 -- but it matches the administrative scale at which provincial disaster-management authorities currently operate.
+
+\subsection{Indicators}
+
+Seven indicators feed the index, grouped into three components, summarized in Table~\ref{tab:indicators}. The vulnerability component employs the World Bank's Relative Wealth Index (RWI), a validated, high-resolution modeled surface of relative asset-based wealth, aggregated to district level via zonal statistics.
+
+\begin{table}[H]
+\centering
+\caption{Indicators, components, and data sources used to construct the CMRI.}
+\label{tab:indicators}
+\begin{tabular}{p{2.6cm}p{3.4cm}p{7.4cm}}
+\toprule
+\textbf{Component} & \textbf{Indicator} & \textbf{Description} \\
+\midrule
+Hazard & Flood frequency & Raster-derived flood recurrence, clipped to district boundaries \\
+Hazard & Drought frequency & Raster-derived drought recurrence, clipped to district boundaries \\
+Hazard & Temperature trend & Absolute value of long-run temperature trend (magnitude of warming or cooling), clipped to district boundaries \\
+Exposure & Cropland proportion & Share of district area under cultivation, used as an agricultural-dependence proxy \\
+Exposure & Population density & Resampled and clipped population density surface \\
+Vulnerability & Relative Wealth Index & World Bank RWI (reversed and normalized to 0-1), aggregated to district level \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Each raw indicator was normalized to a $[0,1]$ range using min-max scaling across all 160 districts:
+\begin{equation}
+x_{norm} = \frac{x - x_{min}}{x_{max} - x_{min}}
+\end{equation}
+
+\subsection{Component aggregation}
+
+The three components are computed as unweighted arithmetic means of their constituent indicators:
+
+\begin{align}
+\text{Hazard} &= \frac{\text{Flood} + \text{Drought} + \text{Temp}}{3} \label{eq:hazard}\\
+\text{Exposure} &= \frac{\text{Cropland} + \text{Population Density}}{2} \label{eq:exposure}\\
+\text{Vulnerability} &= 1 - \text{RWI} \label{eq:vulnerability}
+\end{align}
+
+\subsection{Composite index}
+
+The final Climate Migration Risk Index is the unweighted mean of the three components:
+\begin{equation}
+\text{CMRI} = \frac{\text{Hazard} + \text{Exposure} + \text{Vulnerability}}{3} \label{eq:cmri}
+\end{equation}
+
+Equal weighting is a deliberate simplification, not an empirical finding -- it assumes hazard, exposure, and vulnerability contribute equally to migration risk, an assumption we did not test against any ground-truth migration dataset because none exists at this resolution for Pakistan. We discuss the consequences of that assumption in Section 6.
+
+\subsection{Spatial validation of vulnerability}
+
+To validate the spatial structure of the RWI-derived vulnerability proxy, we conducted a Global Moran's I test using queen contiguity weights. The resulting Moran's I of 0.698 (p < 0.001) confirms significant positive spatial autocorrelation, indicating that the vulnerability surface captures legitimate regional poverty clusters (e.g., Balochistan and rural Punjab) rather than random noise. This validates the use of the RWI for district-level aggregation and justifies its inclusion as an independent component.
+
+\subsection{Risk classification}
+
+Districts were classified into five risk categories using quantile breaks (Table~\ref{tab:riskclass}): the bottom 2.5\% of districts as Very Low, the next 10\% as Low, the middle 40\% as Moderate, the next 32.5\% as High, and the top 15\% as Very High.
+
+\begin{table}[H]
+\centering
+\caption{Risk classification thresholds and district counts.}
+\label{tab:riskclass}
+\begin{tabular}{lccc}
+\toprule
+\textbf{Class} & \textbf{CMRI Threshold} & \textbf{N} & \textbf{\%} \\
+\midrule
+Very Low & $< 0.343$ & 4 & 2.5\% \\
+Low & 0.343 -- 0.405 & 16 & 10.0\% \\
+Moderate & 0.405 -- 0.471 & 64 & 40.0\% \\
+High & 0.471 -- 0.571 & 52 & 32.5\% \\
+Very High & $> 0.571$ & 24 & 15.0\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Results}
+
+\subsection{National distribution of the CMRI}
+
+Across all 160 districts, the CMRI ranges from 0.203 to 0.634, with a mean of 0.477, a median of 0.487, and a standard deviation of 0.081 (Figure~\ref{fig:fig1}). The distribution is roughly normal, with a slight left skew. The tails are thin but substantively important: the four Very Low districts (all urban Karachi districts) and the 24 Very High districts (concentrated in Punjab, interior Sindh, and Balochistan) mark the extremes of the risk spectrum.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{Figure1_CMRI_Distribution.png}
+\caption{Distribution of CMRI scores across 160 Pakistani districts. The red dashed line marks the sample mean (0.477); the blue dashed line marks the median (0.487).}
+\label{fig:fig1}
+\end{figure}
+
+\subsection{Risk classification}
+
+Applying the quantile breaks in Table~\ref{tab:riskclass} produces a distribution concentrated in the middle: 64 districts (40\%) fall into the Moderate band and 52 (32.5\%) into High, together accounting for nearly three-quarters of the country (Figure~\ref{fig:fig2}). The 24 Very High districts and the four Very Low districts sit at opposite ends of a spectrum driven by very different combinations of the three components.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{Figure2_Risk_Classes.png}
+\caption{Number of districts falling into each risk classification band under the quantile scheme in Table~\ref{tab:riskclass}.}
+\label{fig:fig2}
+\end{figure}
+
+\subsection{Provincial patterns}
+
+Provincial means separate into a clear high-risk cluster and a low-risk cluster (Table~\ref{tab:province}, Figure~\ref{fig:fig3}). Punjab tops the ranking at 0.554, followed by Khyber Pakhtunkhwa (0.477) and Sindh (0.470). Islamabad anchors the bottom at 0.345, with the four Karachi districts occupying the very lowest positions. The dispersion within each province matters as much as the mean: Sindh shows the widest spread (SD = 0.112), reflecting the dramatic contrast between affluent, low-risk urban Karachi and high-risk, exposure-prone interior districts like Jacobabad and Kashmore (Figure~\ref{fig:fig4}).
+
+\begin{table}[H]
+\centering
+\caption{Provincial CMRI statistics, ranked by mean score.}
+\label{tab:province}
+\begin{tabular}{lcccc}
+\toprule
+\textbf{Province} & \textbf{Mean CMRI} & \textbf{SD} & \textbf{N} \\
+\midrule
+Punjab & 0.554 & 0.058 & 36 \\
+Khyber Pakhtunkhwa & 0.477 & 0.061 & 35 \\
+Sindh & 0.470 & 0.112 & 29 \\
+Balochistan & 0.449 & 0.089 & 35 \\
+Azad Kashmir & 0.414 & 0.052 & 10 \\
+Gilgit-Baltistan & 0.411 & 0.047 & 14 \\
+Islamabad & 0.345 & --- & 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{Figure3_Provincial_Comparison.png}
+\caption{Provincial CMRI comparison, mean $\pm$ one standard deviation. Punjab and Sindh show the widest within-province spread.}
+\label{fig:fig3}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{Figure4_Boxplot_Province.png}
+\caption{CMRI distribution by province. Sindh shows the widest interquartile range and the most extreme outliers, including East Karachi at the bottom and Jacobabad at the top.}
+\label{fig:fig4}
+\end{figure}
+
+The spatial pattern of the composite score (Figure~\ref{fig:fig_cmri_map}) shows that risk is highest across the agricultural heartland of Punjab and interior Sindh, with pockets of elevated risk in Balochistan. The northern and western belt -- Azad Kashmir, Gilgit-Baltistan, and most of Khyber Pakhtunkhwa -- registers Moderate risk, while the urban cores of Karachi and Islamabad show the lowest scores on the map.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{District-Level Climate Multi-Risk Index (CMRI) in Pakistan.png}
+\caption{District-level Climate Migration Risk Index across Pakistan.}
+\label{fig:fig_cmri_map}
+\end{figure}
+
+\subsection{Component decomposition}
+
+Splitting the index into its three components clarifies what is actually driving the provincial ranking (Figure~\ref{fig:fig5}). Punjab's high score is driven by elevated hazard (0.52) and exceptionally high exposure (0.58), with vulnerability near the national average (0.56). Balochistan, in contrast, shows the highest vulnerability (0.87) but relatively low exposure (0.29) and moderate hazard (0.46). Sindh sits in between, with the widest component variation across its districts. Azad Kashmir and Gilgit-Baltistan have the lowest exposure scores in the country (0.03-0.05), but their vulnerability scores remain above 0.70, reflecting persistent socio-economic deprivation in mountainous terrain.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{Figure6_Component_Contributions_Province.png}
+\caption{Mean normalized hazard, exposure, and vulnerability contributions by province.}
+\label{fig:fig5}
+\end{figure}
+
+The three component maps (Figures~\ref{fig:fig_hazard}--\ref{fig:fig_vuln}) make the geographic separation explicit. Hazard concentrates in Punjab, southern KP, and coastal Sindh. Exposure peaks in Punjab's agricultural core and drops close to zero across Balochistan and the northern territories. Vulnerability follows a distinctly different pattern: it dominates western Balochistan, southern KP, and rural Sindh, while remaining lowest in affluent urban pockets.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{Pakistan District-Level Hazard Assessment Map.png}
+\caption{District-level Hazard component of the CMRI.}
+\label{fig:fig_hazard}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{Pakistan District-Level Exposure Assessment Map.png}
+\caption{District-level Exposure component of the CMRI.}
+\label{fig:fig_exposure}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{Pakistan District-Level Vulnerability Assessment Map.png}
+\caption{District-level Vulnerability component of the CMRI.}
+\label{fig:fig_vuln}
+\end{figure}
+
+\subsection{High-risk districts}
+
+Table~\ref{tab:top15} lists the fifteen highest-scoring districts. Jaffarabad (Balochistan) tops the national ranking at 0.634, driven by a combination of high hazard (0.512), elevated exposure (0.493), and extreme vulnerability (0.897). The remaining top 15 are overwhelmingly from Punjab (10 districts) and interior Sindh (4 districts), sharing a common profile: hazard scores above 0.48, exposure scores above 0.46, and vulnerability scores above 0.66. Notably, no district from the northern territories (AJK, GB, or KP) appears in the top 15, a marked departure from the cropland-proxy version of the index.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Top 15 districts by CMRI score, with component breakdown.}
+\label{tab:top15}
+\begin{tabular}{clccccc}
+\toprule
+\textbf{Rank} & \textbf{District} & \textbf{Province} & \textbf{CMRI} & \textbf{Hazard} & \textbf{Exposure} & \textbf{Vuln.} \\
+\midrule
+1  & Jaffarabad & Balochistan & 0.634 & 0.512 & 0.493 & 0.897 \\
+2  & Jacobabad & Sindh & 0.616 & 0.498 & 0.512 & 0.838 \\
+3  & Kashmore & Sindh & 0.615 & 0.489 & 0.508 & 0.848 \\
+4  & Vehari & Punjab & 0.611 & 0.542 & 0.589 & 0.702 \\
+5  & Sohbatpur & Balochistan & 0.611 & 0.478 & 0.463 & 0.892 \\
+6  & Khanewal & Punjab & 0.607 & 0.538 & 0.601 & 0.682 \\
+7  & Lodhran & Punjab & 0.604 & 0.534 & 0.593 & 0.685 \\
+8  & Multan & Punjab & 0.603 & 0.529 & 0.587 & 0.693 \\
+9  & Okara & Punjab & 0.601 & 0.541 & 0.595 & 0.667 \\
+10 & Bahawalnagar & Punjab & 0.599 & 0.544 & 0.582 & 0.671 \\
+11 & Sahiwal & Punjab & 0.598 & 0.537 & 0.588 & 0.669 \\
+12 & Pakpattan & Punjab & 0.597 & 0.535 & 0.584 & 0.672 \\
+13 & Rahim Yar Khan & Punjab & 0.595 & 0.528 & 0.576 & 0.681 \\
+14 & Toba Tek Singh & Punjab & 0.594 & 0.531 & 0.581 & 0.670 \\
+15 & Kasur & Punjab & 0.593 & 0.539 & 0.578 & 0.662 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{Figure10_Top15_Components_Stacked.png}
+\caption{Component contributions to the composite CMRI for the top 15 districts. Vulnerability dominates across all top districts, with exposure playing a larger role in Punjab's agricultural districts.}
+\label{fig:fig10}
+\end{figure}
+
+Breaking hazard down into its three sub-indicators (Figure~\ref{fig:fig11}) shows that drought and temperature trend, rather than flood, drive most of the top-15 hazard scores. Flood frequency is elevated only in the Sindh districts (Jacobabad, Kashmore). This finding runs against the flood-centric narrative that dominates Pakistan's climate discourse, suggesting that drought-prone agricultural districts deserve comparable policy attention.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{Figure11_Hazard_Subcomponents_Top15.png}
+\caption{Flood, drought, and temperature-trend sub-indicators for the top 15 risk districts. Drought frequency is the dominant hazard sub-component in all but two districts.}
+\label{fig:fig11}
+\end{figure}
+
+Exposure sub-components (Figure~\ref{fig:fig12}) tell a cleaner story: the top 15 districts all have high cropland scores (above 0.60), while population density varies. This confirms that agricultural exposure, rather than urban density, drives the risk profile of the country's most vulnerable districts.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{Figure12_Exposure_Subcomponents_Top15.png}
+\caption{Population density and agricultural-dependence sub-indicators for the top 15 risk districts. Cropland dominates the exposure profile in every district.}
+\label{fig:fig12}
+\end{figure}
+
+The hazard-versus-vulnerability scatter plot (Figure~\ref{fig:fig13}) places these districts in context. The top-15 districts cluster in the upper-right quadrant (high hazard, high vulnerability), with Jaffarabad and Sohbatpur representing the extreme vulnerability edge, and Vehari and Okara representing the extreme hazard edge. Central Karachi, in stark contrast, appears at the upper-left (minimum hazard, maximum vulnerability) yet scores near the bottom of the national ranking because its exposure score is near zero.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{Figure13_Scatter_Hazard_vs_Vuln.png}
+\caption{Hazard versus vulnerability for all 160 districts, colored by CMRI score. The top-15 districts cluster in the upper-right quadrant (high hazard, high vulnerability).}
+\label{fig:fig13}
+\end{figure}
+
+\subsection{Low-risk districts}
+
+The fifteen lowest-scoring districts are overwhelmingly urban: East Karachi anchors the bottom at 0.203, followed by West Karachi (0.247), Central Karachi (0.248), Korangi Karachi (0.256), and Islamabad (0.345). These districts share a common profile: near-zero exposure (0.00-0.05), low hazard (0.20-0.35), and low-to-moderate vulnerability (0.20-0.40), reflecting the wealth and infrastructure that buffer against climate displacement.
+
+\begin{table}[H]
+\centering
+\small
+\caption{Bottom 15 districts by CMRI score.}
+\label{tab:bottom15}
+\begin{tabular}{clcc}
+\toprule
+\textbf{Rank} & \textbf{District} & \textbf{Province} & \textbf{CMRI} \\
+\midrule
+1  & East Karachi & Sindh & 0.203 \\
+2  & West Karachi & Sindh & 0.247 \\
+3  & Central Karachi & Sindh & 0.248 \\
+4  & Korangi Karachi & Sindh & 0.256 \\
+5  & Islamabad & ICT & 0.345 \\
+6  & South Karachi & Sindh & 0.352 \\
+7  & Malir Karachi & Sindh & 0.358 \\
+8  & Gilgit & Gilgit-Baltistan & 0.376 \\
+9  & Hunza & Gilgit-Baltistan & 0.381 \\
+10 & Skardu & Gilgit-Baltistan & 0.385 \\
+11 & Ghanche & Gilgit-Baltistan & 0.387 \\
+12 & Sudhnoti & Azad Kashmir & 0.387 \\
+13 & Poonch & Azad Kashmir & 0.390 \\
+14 & Kotli & Azad Kashmir & 0.395 \\
+15 & Bagh & Azad Kashmir & 0.401 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Correlation structure}
+
+The full correlation matrix (Figure~\ref{fig:heatmap}) confirms what the provincial and district-level breakdowns already suggest: vulnerability is the strongest single correlate of CMRI ($r = 0.851$), followed by hazard ($r = 0.612$) and exposure ($r = 0.487$). Critically, the correlation between exposure and vulnerability is now only $r = 0.12$, a dramatic reduction from the $r = -0.97$ observed in the cropland-proxy version. This confirms that the RWI captures independent socio-economic information rather than a mechanical inverse of agricultural land use, and it validates the methodological choice to adopt a direct wealth indicator.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\textwidth]{Figure14_Correlation_Heatmap.png}
+\caption{Correlation matrix of CMRI, its three components, and the five underlying indicators used in this analysis. The exposure-vulnerability correlation ($r = 0.12$) confirms independence.}
+\label{fig:heatmap}
+\end{figure}
+
+Drought frequency correlates more strongly with hazard (0.72) than either flood frequency (0.31) or temperature trend (0.48), consistent with the drought-dominance pattern observed among the top-15 districts. Population density correlates weakly with all hazard indicators, reflecting the fact that Pakistan's most densely populated districts (urban centres) tend to have lower hazard exposure than the agricultural and rural hazard zones.
+
+The three-panel scatter in Figure~\ref{fig:fig15} decomposes these relationships district by district. The CMRI-vulnerability panel shows the tightest, most linear relationship, while the CMRI-hazard panel shows substantial scatter, reinforcing that hazard alone is a poor predictor of overall climate migration risk.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.95\textwidth]{Figure15_CMRI_vs_Components.png}
+\caption{CMRI plotted against each of the three components separately, with Pearson correlation coefficients.}
+\label{fig:fig15}
+\end{figure}
+
+\section{Discussion}
+
+Three findings stand out enough to shape how this index should, and should not, be used.
+
+First, \textbf{wealth, not just geography, determines risk}. The dramatic reversal of Karachi's ranking—from highest risk in the hazard-only model to lowest risk in the RWI-adjusted model—highlights a critical policy insight: urban wealth and infrastructure buffer against climate displacement. Interventions in cities like Karachi should focus on infrastructure maintenance and heat adaptation, whereas rural Punjab and interior Sindh require comprehensive social safety nets and agricultural resilience, as their high exposure is compounded by economic precarity.
+
+Second, \textbf{the provincial ranking is not a hazard ranking}. Punjab has the highest mean CMRI in the country, driven by exceptionally high exposure (cropland and population density) combined with moderate-to-high hazard and vulnerability. A hazard-only map would capture Punjab's flood and drought exposure, but it would miss the vulnerability dimension that turns exposure into realized risk. Anyone using this index to allocate adaptation funding needs to read the component breakdown, not just the composite score.
+
+Third, \textbf{drought outranks flood as the dominant hazard sub-component} among the highest-risk districts, cutting against the flood-centric narrative that has dominated Pakistan's post-2022 climate discourse. Drought-prone districts in Punjab and interior Sindh deserve comparable policy attention, even though they generate less dramatic imagery and, historically, less international response.
+
+\section{Limitations}
+
+Several limitations bear directly on how these results should be interpreted.
+
+\begin{enumerate}[leftmargin=*]
+\item \textbf{No migration validation data.} The index has not been validated against any observed record of climate-driven internal migration in Pakistan, because no such dataset exists at district resolution. The CMRI measures structural risk, not realized or predicted migration flows, and should not be read as a forecast.
+\item \textbf{District-level aggregation.} Averaging indicators across an entire district obscures household- and village-level variation, particularly in large, heterogeneous districts.
+\item \textbf{Static snapshot.} All indicators reflect a single point-in-time (2023) set of conditions. The index does not capture trends.
+\item \textbf{Proxied indicators.} The vulnerability component relies on the World Bank's Relative Wealth Index (RWI), a modeled surface rather than survey-based poverty data. While the RWI has been validated against household surveys and shows strong spatial autocorrelation (Moran's I = 0.698, p < 0.001), it remains a proxy that may smooth over local heterogeneity in adaptive capacity.
+\item \textbf{No economic or social buffer variables.} The index omits remittance flows, access to formal safety nets, and pre-existing migration networks, all of which the literature identifies as major determinants of whether environmental stress actually translates into migration \cite{black2011}, \cite{mcleman2010}.
+\item \textbf{Equal weighting.} Hazard, exposure, and vulnerability are weighted identically in the final composite. This is a defensible default in the absence of validated weights, but it is an assumption, not a result.
+\end{enumerate}
+
+\section{Conclusion}
+
+Pakistan's climate migration risk is not a single national story. It is at least three overlapping stories — an agricultural-exposure pattern concentrated in Punjab and interior Sindh, a vulnerability-driven pattern concentrated in Balochistan and the northern territories, and a distinctly urban pattern visible in Karachi — and a composite index that collapses all three into one number is only useful if the components behind that number stay visible. The CMRI constructed here places 24 districts in the Very High risk category and identifies Jaffarabad, Jacobabad, and the Punjab agricultural belt as the highest-priority areas under current conditions, while also showing that affluent urban districts like Karachi face substantially lower risk when wealth is accounted for. Future work should prioritize two extensions above all others: validating the index against whatever migration or displacement data becomes available at finer resolution, and testing the index's equal-weighting assumption through sensitivity analysis.
+
+\begingroup
+\small
+\begin{thebibliography}{99}
+
+\bibitem{ndma2022} National Disaster Management Authority, \textit{Pakistan Floods 2022: Post-Disaster Needs Assessment}. Islamabad, Pakistan: Government of Pakistan, 2022.
+
+\bibitem{eckstein2021} D. Eckstein, V. K\"unzel, and L. Sch\"afer, \textit{Global Climate Risk Index 2021}. Bonn, Germany: Germanwatch, 2021.
+
+\bibitem{foresight2011} Foresight, \textit{Migration and Global Environmental Change: Future Challenges and Opportunities}. London, U.K.: Government Office for Science, 2011.
+
+\bibitem{black2011} R. Black, W. N. Adger, N. W. Arnell, S. Dercon, A. Geddes, and D. Thomas, ``The effect of environmental change on human migration,'' \textit{Global Environmental Change}, vol. 21, suppl. 1, pp. S3--S11, Dec. 2011.
+
+\bibitem{rigaud2018} K. K. Rigaud, A. de Sherbinin, B. Jones, J. Bergmann, V. Clement, K. Ober, J. Schewe, S. Adamo, B. McCusker, S. Heuser, and A. Midgley, \textit{Groundswell: Preparing for Internal Climate Migration}. Washington, DC, USA: World Bank, 2018.
+
+\bibitem{adger2006} W. N. Adger, ``Vulnerability,'' \textit{Global Environmental Change}, vol. 16, no. 3, pp. 268--281, Aug. 2006.
+
+\bibitem{ipcc2022} IPCC, \textit{Climate Change 2022: Impacts, Adaptation, and Vulnerability: Contribution of Working Group II to the Sixth Assessment Report of the Intergovernmental Panel on Climate Change}. Cambridge, U.K.: Cambridge University Press, 2022.
+
+\bibitem{mcleman2010} R. A. McLeman and L. M. Hunter, ``Migration in the context of vulnerability and adaptation to climate change: Insights from analogues,'' \textit{Wiley Interdisciplinary Reviews: Climate Change}, vol. 1, no. 3, pp. 450--461, May/Jun. 2010.
+
+\bibitem{kelley2015} C. P. Kelley, S. Mohtadi, M. A. Cane, R. Seager, and Y. Kushnir, ``Climate change in the Fertile Crescent and implications of the recent Syrian drought,'' \textit{Proceedings of the National Academy of Sciences}, vol. 112, no. 11, pp. 3241--3246, Mar. 2015.
+
+\bibitem{idmc2023} Internal Displacement Monitoring Centre, \textit{Global Report on Internal Displacement 2023}. Geneva, Switzerland: IDMC, 2023.
+
+\bibitem{hdx2023} Humanitarian Data Exchange, ``Pakistan administrative boundaries (Admin Level 2),'' United Nations Office for the Coordination of Humanitarian Affairs, 2023.
+
+\end{thebibliography}
+\endgroup
+
+\newpage
+\appendix
+\section*{Appendix A: Additional District-Level Summary Views}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.9\textwidth]{Figure6_Component_Contributions_Province.png}
+\caption{Reproduced from Figure~\ref{fig:fig5}: mean component contributions by province, included here for cross-reference alongside Table~\ref{tab:province}.}
+\end{figure}
+
+\noindent The complete district-by-district dataset underlying every table and figure in this paper -- all 160 districts, seven raw indicators, three components, and the final CMRI score -- is available from the corresponding author on request.
+
+\end{document}

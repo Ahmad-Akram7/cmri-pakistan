@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A fully featured admin theme which can be used to build CRM, CMS, etc.">
+    <meta name="author" content="Coderthemes">
+
+    <!-- App favicon -->
+    <link rel="shortcut icon" href="/districtlevel/Content/images/favicon.ico">
+
+    <!-- App title -->
+    <title>PSLM Dashboard</title>
+
+    <!--Morris Chart CSS -->
+    <link href="/districtlevel/Content/plugins/morris/morris.css" rel="stylesheet" />
+
+    <!-- App css -->
+    <link href="/districtlevel/Content/css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="/districtlevel/Content/css/core.css" rel="stylesheet" type="text/css" />
+    <link href="/districtlevel/Content/css/components.css" rel="stylesheet" type="text/css" />
+    <link href="/districtlevel/Content/css/icons.css" rel="stylesheet" type="text/css" />
+    <link href="/districtlevel/Content/css/pages.css" rel="stylesheet" type="text/css" />
+    <link href="/districtlevel/Content/css/menu.css" rel="stylesheet" type="text/css" />
+    <link href="/districtlevel/Content/css/heroic-features.css" rel="stylesheet" />
+    <link href="/districtlevel/Content/css/responsive.css" rel="stylesheet" type="text/css" />
+    <link href="/districtlevel/Content/plugins/switchery/switchery.min.css" rel="stylesheet" />
+
+    <!-- HTML5 Shiv and Respond.js IE8 support of HTML5 elements and media queries -->
+    <!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
+    <!--[if lt IE 9]>
+    <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
+    <script src="https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js"></script>
+    <![endif]-->
+    
+
+    <script src="/districtlevel/Scripts/modernizr.min.js"></script>
+
+</head>
+
+
+<body class="fixed-left">
+
+    <!-- Loader -->
+    <div id="preloader">
+        <div id="status">
+            <div class="spinner">
+                <div class="spinner-wrapper">
+                    <div class="rotator">
+                        <div class="inner-spin"></div>
+                        <div class="inner-spin"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Begin page -->
+    <div id="wrapper">
+
+        <!-- Top Bar Start -->
+        <div class="topbar">
+
+            <!-- LOGO -->
+            <div class="topbar-left">
+                <a href="/" class="logo"><span>PSLM</span><i class="mdi mdi-cube"></i></a>
+                <!-- Image logo -->
+                <!--<a href="index.html" class="logo">-->
+                <!--<span>-->
+                <!--<img src="assets/images/logo.png" alt="" height="30">-->
+                <!--</span>-->
+                <!--<i>-->
+                <!--<img src="assets/images/logo_sm.png" alt="" height="28">-->
+                <!--</i>-->
+                <!--</a>-->
+            </div>
+
+            <!-- Button mobile view to collapse sidebar menu -->
+            <div class="navbar navbar-default" role="navigation">
+                <div class="container">
+
+                    <!-- Navbar-left -->
+                    <ul class="nav navbar-nav navbar-left">
+                        <li>
+                            <button class="button-menu-mobile open-left waves-effect waves-light">
+                                <i class="mdi mdi-menu"></i>
+                            </button>
+                        </li>
+                        
+                        
+                        
+                    </ul>
+
+                    <!-- Right(Notification) -->
+                    <ul class="nav navbar-nav navbar-right">
+                        
+
+                        <li>
+                            
+
+                            <ul class="dropdown-menu dropdown-menu-right arrow-dropdown-menu arrow-menu-right dropdown-lg user-list notify-list">
+                                
+                                
+                                <li>
+                                    <a href="#" class="user-list-item">
+                                        <div class="avatar">
+                                            <img src="/districtlevel/Content/images/users/avatar-3.jpg" alt="" />
+                                        </div>
+                                        <div class="user-desc">
+                                            <span class="name">Connie Lucas</span>
+                                            <span class="desc">There are new settings available</span>
+                                            <span class="time">2 hours ago</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" class="user-list-item">
+                                        <div class="avatar">
+                                            <img src="/districtlevel/Content/images/users/avatar-4.jpg" alt="">
+                                        </div>
+                                        <div class="user-desc">
+                                            <span class="name">Margaret Becker</span>
+                                            <span class="desc">There are new settings available</span>
+                                            <span class="time">2 hours ago</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li class="all-msgs text-center">
+                                    <p class="m-0"><a href="#">See all Messages</a></p>
+                                </li>
+                            </ul>
+                        </li>
+
+                        
+
+                        <li class="dropdown user-box">
+                            <a href="" class="dropdown-toggle waves-effect waves-light user-link" data-toggle="dropdown" aria-expanded="true">
+                                
+                                <img src="/districtlevel/Content/images/users/download.png" alt="user-img" class="img-circle user-img" />
+                            </a>
+
+                            <ul class="dropdown-menu dropdown-menu-right arrow-dropdown-menu arrow-menu-right user-list notify-list">
+                                <li>
+                                    <h5>Hi, John</h5>
+                                </li>
+                                <li><a href="javascript:void(0)"><i class="ti-user m-r-5"></i> Profile</a></li>
+                                <li><a href="javascript:void(0)"><i class="ti-settings m-r-5"></i> Settings</a></li>
+                                <li><a href="javascript:void(0)"><i class="ti-lock m-r-5"></i> Lock screen</a></li>
+                                <li><a href="javascript:void(0)"><i class="ti-power-off m-r-5"></i> Logout</a></li>
+                            </ul>
+                        </li>
+
+                    </ul> <!-- end navbar-right -->
+
+                </div><!-- end container -->
+            </div><!-- end navbar -->
+        </div>
+        <!-- Top Bar End -->
+        <!-- ========== Left Sidebar Start ========== -->
+        <div class="left side-menu">
+            <div class="sidebar-inner slimscrollleft">
+
+                <!--- Sidemenu -->
+                <div id="sidebar-menu">
+                    <div class="user-details">
+                        <div class="overlay"></div>
+                        <div class="text-center">
+                            
+                            <img src="/districtlevel/Content/images/users/download.png" alt="" class="thumb-md img-circle" />
+                        </div>
+                        <div class="user-info">
+                            <div>
+                                <a href="#setting-dropdown" class="dropdown-toggle" data-toggle="dropdown" aria-expanded="false">Saddam Hussain<span class="mdi mdi-menu-down"></span></a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="dropdown" id="setting-dropdown">
+                        <ul class="dropdown-menu">
+                            <li><a href="javascript:void(0)"><i class="mdi mdi-face-profile m-r-5"></i> Profile</a></li>
+                            <li><a href="javascript:void(0)"><i class="mdi mdi-account-settings-variant m-r-5"></i> Settings</a></li>
+                            <li><a href="javascript:void(0)"><i class="mdi mdi-lock m-r-5"></i> Lock screen</a></li>
+                            <li><a href="javascript:void(0)"><i class="mdi mdi-logout m-r-5"></i> Logout</a></li>
+                        </ul>
+                    </div>
+
+                    <ul>
+                        <li class="menu-title">Navigation</li>
+
+                        <li class="has_sub">
+                            <a href="javascript:void(0);" class="waves-effect"><i class="mdi mdi-view-dashboard"></i><span class="badge badge-success pull-right">2</span> <span> Dashboard </span> </a>
+                            <ul class="list-unstyled">
+                                <li><a href="#">Option 1</a></li>
+                                <li><a href="#">Option 2</a></li>
+                                <li><a href="#">Option 3</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="has_sub">
+                            <a href="/education/index" class="waves-effect"><i class="mdi mdi-invert-colors"></i> <span> Education </span> <span class="menu-arrow"></span></a>
+                            <ul class="list-unstyled">
+                                <li><a href="/home/index">Dashboard</a></li>
+                                <li><a href="/education/ImportFile">Upload Data</a></li>
+                                <li><a href="/education/download">Download District Data</a></li>
+                                <li><a href="/education/downloadprovincial">Download Provincial Data</a></li>
+                                <li><a href="/education/ProvinceComparision">Province Comparision</a></li>
+                                <li><a href="/education/DistrictComparision">District Comparision</a></li>
+
+                            </ul>
+                        </li>
+
+                        <li class="has_sub">
+                            <a href="/health/index" class="waves-effect"><i class="mdi mdi-layers"></i><span> Health </span> <span class="menu-arrow"></span></a>
+                            <ul class="list-unstyled">
+                                <li><a href="/health/index">Dashboard</a></li>
+                                <li><a href="/health/ImportFile">Upload Data</a></li>
+                                <li><a href="admin-nestable.html">Option 3</a></li>
+                                <li><a href="admin-rangeslider.html">Option 4</a></li>
+                                
+                            </ul>
+                        </li>
+
+                        <li class="has_sub">
+                            <a href="javascript:void(0);" class="waves-effect"><i class="mdi mdi-calendar"></i><span>Housing & Sanitation</span> <span class="menu-arrow"></span></a>
+                            <ul class="list-unstyled">
+                                <li><a href="/housing/index">Dashboard</a></li>
+                                <li><a href="/housing/index2">Dashboard Toilet</a></li>
+                                <li><a href="/housing/ImportFile">Upload Data</a></li>
+                                <li><a href="#">Option 3</a></li>
+                                <li><a href="#">Option 4</a></li>
+                            </ul>
+                        </li>
+
+                        <li class="has_sub">
+                            <a href="javascript:void(0);" class="waves-effect"><i class="mdi mdi-email "></i><span class="d-block"> Household Economic</span> <span class="menu-arrow"></span></a>
+                            <ul class="list-unstyled">
+                                <li><a href="#">Option 1</a></li>
+                                <li><a href="#">Option 2</a></li>
+                                <li><a href="#">Option 3</a></li>
+                                <li><a href="#">Option 4</a></li>
+                            </ul>
+                        </li>
+
+                        
+
+                        
+
+                        
+
+                        
+
+                        
+                        
+                        
+
+                        
+
+                    </ul>
+                </div>
+                <!-- Sidebar -->
+                <div class="clearfix"></div>
+
+                
+
+            </div>
+            <!-- Sidebar -left -->
+
+        </div>
+        <!-- Left Sidebar End -->
+        <!-- ============================================================== -->
+        <!-- Start right Content here -->
+        <!-- ============================================================== -->
+
+
+        <div class="content-page">
+            <div class="content">
+                
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Error</title>
+</head>
+<body>
+    <hgroup>
+        <h1>Error.</h1>
+        <h2>An error occurred while processing your request.</h2>
+    </hgroup>
+</body>
+</html>
+
+
+            </div> <!-- content -->
+                <footer class="footer text-right">
+                    2026 © PSLM Dashboard
+                </footer>
+
+            </div>
+
+
+            <!-- ============================================================== -->
+            <!-- End Right content here -->
+            <!-- ============================================================== -->
+            <!-- Right Sidebar -->
+            <div class="side-bar right-bar">
+                <a href="javascript:void(0);" class="right-bar-toggle">
+                    <i class="mdi mdi-close-circle-outline"></i>
+                </a>
+                <h4 class="">Settings</h4>
+                <div class="setting-list nicescroll">
+                    <div class="row m-t-20">
+                        <div class="col-xs-8">
+                            <h5 class="m-0">Notifications</h5>
+                            <p class="text-muted m-b-0"><small>Do you need them?</small></p>
+                        </div>
+                        <div class="col-xs-4 text-right">
+                            <input type="checkbox" checked data-plugin="switchery" data-color="#7fc1fc" data-size="small" />
+                        </div>
+                    </div>
+
+                    <div class="row m-t-20">
+                        <div class="col-xs-8">
+                            <h5 class="m-0">API Access</h5>
+                            <p class="m-b-0 text-muted"><small>Enable/Disable access</small></p>
+                        </div>
+                        <div class="col-xs-4 text-right">
+                            <input type="checkbox" checked data-plugin="switchery" data-color="#7fc1fc" data-size="small" />
+                        </div>
+                    </div>
+
+                    <div class="row m-t-20">
+                        <div class="col-xs-8">
+                            <h5 class="m-0">Auto Updates</h5>
+                            <p class="m-b-0 text-muted"><small>Keep up to date</small></p>
+                        </div>
+                        <div class="col-xs-4 text-right">
+                            <input type="checkbox" checked data-plugin="switchery" data-color="#7fc1fc" data-size="small" />
+                        </div>
+                    </div>
+
+                    <div class="row m-t-20">
+                        <div class="col-xs-8">
+                            <h5 class="m-0">Online Status</h5>
+                            <p class="m-b-0 text-muted"><small>Show your status to all</small></p>
+                        </div>
+                        <div class="col-xs-4 text-right">
+                            <input type="checkbox" checked data-plugin="switchery" data-color="#7fc1fc" data-size="small" />
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <!-- /Right-bar -->
+
+        </div>
+    <!-- END wrapper -->
+
+
+    <script type="text/javascript">
+        var resizefunc = [];
+    </script>
+
+    <!-- jQuery  -->
+    <script src="/districtlevel/Scripts/jquery.min.js"></script>
+    <script src="/districtlevel/Scripts/bootstrap.min.js"></script>
+    <script src="/districtlevel/Scripts/detect.js"></script>
+    <script src="/districtlevel/Scripts/fastclick.js"></script>
+    <script src="/districtlevel/Scripts/jquery.blockUI.js"></script>
+    <script src="/districtlevel/Scripts/waves.js"></script>
+    <script src="/districtlevel/Scripts/jquery.slimscroll.js"></script>
+    <script src="/districtlevel/Scripts/jquery.slimscroll.js"></script>
+    <script src="/districtlevel/Content/plugins/switchery/switchery.min.js"></script>
+
+    <!-- Counter js  -->
+    <script src="/districtlevel/Content/plugins/waypoints/jquery.waypoints.min.js"></script>
+    <script src="/districtlevel/Content/plugins/counterup/jquery.counterup.min.js"></script>
+
+    <!--Morris Chart-->
+    <script src="/districtlevel/Content/plugins/morris/morris.min.js"></script>
+    <script src="/districtlevel/Content/plugins/raphael/raphael-min.js"></script>
+
+    <!-- Dashboard init -->
+    <script src="/districtlevel/Scripts/pages/jquery.dashboard.js"></script>
+
+    <!-- App js -->
+    <script src="/districtlevel/Scripts/jquery.core.js"></script>
+    <script src="/districtlevel/Scripts/jquery.app.js"></script>
+  
+    
+</body>
+</html>

@@ -1,0 +1,972 @@
+country_code,country_name,indicator_id,indicator_name,index_id,index_name,value,year
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,4.238,1990
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,4.281,1991
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,4.323,1992
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,4.365,1993
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,4.408,1994
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,4.450,1995
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,4.493,1996
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,4.535,1997
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,4.578,1998
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,4.620,1999
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,4.662,2000
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,4.705,2001
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,4.747,2002
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,4.790,2003
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,5.156,2004
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,5.463,2005
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,5.626,2006
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,6.006,2007
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,6.005,2008
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,6.068,2009
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,6.052,2010
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,6.037,2011
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,6.139,2012
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,6.192,2013
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,6.467,2014
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,6.739,2015
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,7.082,2016
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,7.015,2017
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,7.303,2018
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,7.635,2019
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,7.895,2020
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,7.895,2021
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,7.895,2022
+PAK,Pakistan,eys,Expected Years of Schooling (years),HDI,Human Development Index,7.895,2023
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,2.746,1990
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,2.883,1991
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,3.021,1992
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,3.159,1993
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,3.296,1994
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,3.434,1995
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,3.572,1996
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,3.710,1997
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,3.847,1998
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,3.985,1999
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,4.123,2000
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,4.260,2001
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,4.398,2002
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,4.536,2003
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,4.674,2004
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,4.811,2005
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,4.949,2006
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,5.350,2007
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,5.362,2008
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,5.481,2009
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,5.441,2010
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,5.402,2011
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,5.493,2012
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,5.530,2013
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,5.854,2014
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,6.063,2015
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,6.390,2016
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,6.338,2017
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,6.618,2018
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,7.064,2019
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,7.187,2020
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,7.310,2021
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,7.310,2022
+PAK,Pakistan,eys_f,"Expected Years of Schooling, female (years)",GDI,Gender Development Index,7.310,2023
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,5.651,1990
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,5.689,1991
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,5.727,1992
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,5.765,1993
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,5.803,1994
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,5.841,1995
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,5.879,1996
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,5.917,1997
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,5.955,1998
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,5.993,1999
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,6.031,2000
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,6.069,2001
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,6.107,2002
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,6.145,2003
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,6.183,2004
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,6.221,2005
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,6.259,2006
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,6.619,2007
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,6.606,2008
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,6.617,2009
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,6.624,2010
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,6.631,2011
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,6.745,2012
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,6.813,2013
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,7.043,2014
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,7.373,2015
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,7.734,2016
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,7.655,2017
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,7.951,2018
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,8.177,2019
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,8.376,2020
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,8.575,2021
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,8.575,2022
+PAK,Pakistan,eys_m,"Expected Years of Schooling, male (years)",GDI,Gender Development Index,8.575,2023
+PAK,Pakistan,gdi_group,GDI Group,GDI,Gender Development Index,5,2023
+PAK,Pakistan,gii_rank,GII Rank,GII,Gender Inequality Index,145,2023
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,557.533,1990
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,704.026,1991
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,737.045,1992
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,755.332,1993
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,792.531,1994
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,694.393,1995
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,730.866,1996
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,782.227,1997
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,795.085,1998
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,835.864,1999
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,883.895,2000
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,865.448,2001
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,669.639,2002
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,928.268,2003
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,884.809,2004
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,891.622,2005
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,1100.816,2006
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,1065.507,2007
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,1033.375,2008
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,1269.118,2009
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,1305.393,2010
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,1329.526,2011
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,923.140,2012
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,1365.102,2013
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,1400.884,2014
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,1538.064,2015
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,1287.171,2016
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,1458.333,2017
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,1561.264,2018
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,1903.155,2019
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,1997.437,2020
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,2197.287,2021
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,2218.645,2022
+PAK,Pakistan,gni_pc_f,"Gross National Income Per Capita, female (2021 PPP$)",GDI,Gender Development Index,2173.231,2023
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,5524.094,1990
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,5488.336,1991
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,5762.899,1992
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,5679.260,1993
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,5684.479,1994
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,5908.822,1995
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,5976.255,1996
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,5773.774,1997
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,5711.818,1998
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,5792.706,1999
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,5888.411,2000
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,5926.438,2001
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,6107.532,2002
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,6110.621,2003
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,6558.636,2004
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,6925.570,2005
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,7033.254,2006
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,7226.270,2007
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,7259.134,2008
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,7104.790,2009
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,7067.846,2010
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,7123.288,2011
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,7615.724,2012
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,7423.831,2013
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,7621.217,2014
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,7743.580,2015
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,8455.360,2016
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,8613.218,2017
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,8967.022,2018
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,8708.895,2019
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,8300.609,2020
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,8643.480,2021
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,8922.321,2022
+PAK,Pakistan,gni_pc_m,"Gross National Income Per Capita, male (2021 PPP$)",GDI,Gender Development Index,8724.273,2023
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,3137.537,1990
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,3188.342,1991
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,3343.044,1992
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,3305.280,1993
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,3324.291,1994
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,3391.345,1995
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,3442.708,1996
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,3361.768,1997
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,3334.809,1998
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,3395.267,1999
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,3467.718,2000
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,3478.177,2001
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,3474.511,2002
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,3599.030,2003
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,3807.680,2004
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,3998.710,2005
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,4153.821,2006
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,4233.663,2007
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,4232.546,2008
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,4265.558,2009
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,4262.245,2010
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,4300.528,2011
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,4353.056,2012
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,4468.533,2013
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,4585.480,2014
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,4713.527,2015
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,4953.573,2016
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,5116.222,2017
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,5345.548,2018
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,5379.132,2019
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,5214.821,2020
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,5484.459,2021
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,5631.497,2022
+PAK,Pakistan,gnipc,Gross National Income Per Capita (2021 PPP$),HDI,Human Development Index,5501.133,2023
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.257,1990
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.273,1991
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.280,1992
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.286,1993
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.294,1994
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.292,1995
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.300,1996
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.309,1997
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.315,1998
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.323,1999
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.332,2000
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.338,2001
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.331,2002
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.356,2003
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.361,2004
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.365,2005
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.383,2006
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.388,2007
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.387,2008
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.401,2009
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.404,2010
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.408,2011
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.395,2012
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.420,2013
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.431,2014
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.441,2015
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.437,2016
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.445,2017
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.449,2018
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.471,2019
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.473,2020
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.480,2021
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.486,2022
+PAK,Pakistan,hdi_f,HDI female,GDI,Gender Development Index,0.485,2023
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.475,1990
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.478,1991
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.483,1992
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.485,1993
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.488,1994
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.492,1995
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.496,1996
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.497,1997
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.501,1998
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.506,1999
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.510,2000
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.517,2001
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.525,2002
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.531,2003
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.541,2004
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.545,2005
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.550,2006
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.555,2007
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.555,2008
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.555,2009
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.557,2010
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.561,2011
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.565,2012
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.567,2013
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.575,2014
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.580,2015
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.589,2016
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.590,2017
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.589,2018
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.578,2019
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.569,2020
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.571,2021
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.579,2022
+PAK,Pakistan,hdi_m,HDI male,GDI,Gender Development Index,0.579,2023
+PAK,Pakistan,hdi_rank,HDI Rank,HDI,Human Development Index,168,2023
+PAK,Pakistan,ineq_edu,Inequality in eduation,IHDI,Inequality-adjusted Human Development Index,45.182,2010
+PAK,Pakistan,ineq_edu,Inequality in eduation,IHDI,Inequality-adjusted Human Development Index,45.182,2011
+PAK,Pakistan,ineq_edu,Inequality in eduation,IHDI,Inequality-adjusted Human Development Index,44.400,2012
+PAK,Pakistan,ineq_edu,Inequality in eduation,IHDI,Inequality-adjusted Human Development Index,44.400,2013
+PAK,Pakistan,ineq_edu,Inequality in eduation,IHDI,Inequality-adjusted Human Development Index,44.400,2014
+PAK,Pakistan,ineq_edu,Inequality in eduation,IHDI,Inequality-adjusted Human Development Index,44.400,2015
+PAK,Pakistan,ineq_edu,Inequality in eduation,IHDI,Inequality-adjusted Human Development Index,44.400,2016
+PAK,Pakistan,ineq_edu,Inequality in eduation,IHDI,Inequality-adjusted Human Development Index,43.528,2017
+PAK,Pakistan,ineq_edu,Inequality in eduation,IHDI,Inequality-adjusted Human Development Index,43.528,2018
+PAK,Pakistan,ineq_edu,Inequality in eduation,IHDI,Inequality-adjusted Human Development Index,43.528,2019
+PAK,Pakistan,ineq_edu,Inequality in eduation,IHDI,Inequality-adjusted Human Development Index,43.528,2020
+PAK,Pakistan,ineq_edu,Inequality in eduation,IHDI,Inequality-adjusted Human Development Index,43.528,2021
+PAK,Pakistan,ineq_edu,Inequality in eduation,IHDI,Inequality-adjusted Human Development Index,43.528,2022
+PAK,Pakistan,ineq_edu,Inequality in eduation,IHDI,Inequality-adjusted Human Development Index,43.528,2023
+PAK,Pakistan,ineq_inc,Inequality in income,IHDI,Inequality-adjusted Human Development Index,28.205,2010
+PAK,Pakistan,ineq_inc,Inequality in income,IHDI,Inequality-adjusted Human Development Index,27.408,2011
+PAK,Pakistan,ineq_inc,Inequality in income,IHDI,Inequality-adjusted Human Development Index,28.227,2012
+PAK,Pakistan,ineq_inc,Inequality in income,IHDI,Inequality-adjusted Human Development Index,28.227,2013
+PAK,Pakistan,ineq_inc,Inequality in income,IHDI,Inequality-adjusted Human Development Index,28.210,2014
+PAK,Pakistan,ineq_inc,Inequality in income,IHDI,Inequality-adjusted Human Development Index,28.210,2015
+PAK,Pakistan,ineq_inc,Inequality in income,IHDI,Inequality-adjusted Human Development Index,29.571,2016
+PAK,Pakistan,ineq_inc,Inequality in income,IHDI,Inequality-adjusted Human Development Index,29.571,2017
+PAK,Pakistan,ineq_inc,Inequality in income,IHDI,Inequality-adjusted Human Development Index,29.571,2018
+PAK,Pakistan,ineq_inc,Inequality in income,IHDI,Inequality-adjusted Human Development Index,28.156,2019
+PAK,Pakistan,ineq_inc,Inequality in income,IHDI,Inequality-adjusted Human Development Index,28.156,2020
+PAK,Pakistan,ineq_inc,Inequality in income,IHDI,Inequality-adjusted Human Development Index,28.156,2021
+PAK,Pakistan,ineq_inc,Inequality in income,IHDI,Inequality-adjusted Human Development Index,28.156,2022
+PAK,Pakistan,ineq_inc,Inequality in income,IHDI,Inequality-adjusted Human Development Index,28.156,2023
+PAK,Pakistan,ineq_le,Inequality in life expectancy,IHDI,Inequality-adjusted Human Development Index,33.147,2010
+PAK,Pakistan,ineq_le,Inequality in life expectancy,IHDI,Inequality-adjusted Human Development Index,32.694,2011
+PAK,Pakistan,ineq_le,Inequality in life expectancy,IHDI,Inequality-adjusted Human Development Index,32.089,2012
+PAK,Pakistan,ineq_le,Inequality in life expectancy,IHDI,Inequality-adjusted Human Development Index,31.664,2013
+PAK,Pakistan,ineq_le,Inequality in life expectancy,IHDI,Inequality-adjusted Human Development Index,31.023,2014
+PAK,Pakistan,ineq_le,Inequality in life expectancy,IHDI,Inequality-adjusted Human Development Index,30.562,2015
+PAK,Pakistan,ineq_le,Inequality in life expectancy,IHDI,Inequality-adjusted Human Development Index,29.866,2016
+PAK,Pakistan,ineq_le,Inequality in life expectancy,IHDI,Inequality-adjusted Human Development Index,29.381,2017
+PAK,Pakistan,ineq_le,Inequality in life expectancy,IHDI,Inequality-adjusted Human Development Index,28.707,2018
+PAK,Pakistan,ineq_le,Inequality in life expectancy,IHDI,Inequality-adjusted Human Development Index,28.236,2019
+PAK,Pakistan,ineq_le,Inequality in life expectancy,IHDI,Inequality-adjusted Human Development Index,27.429,2020
+PAK,Pakistan,ineq_le,Inequality in life expectancy,IHDI,Inequality-adjusted Human Development Index,27.042,2021
+PAK,Pakistan,ineq_le,Inequality in life expectancy,IHDI,Inequality-adjusted Human Development Index,26.505,2022
+PAK,Pakistan,ineq_le,Inequality in life expectancy,IHDI,Inequality-adjusted Human Development Index,26.042,2023
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,59.728,1990
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,59.864,1991
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,59.983,1992
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,60.083,1993
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,60.197,1994
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,60.273,1995
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,60.466,1996
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,60.623,1997
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,61.134,1998
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,61.54,1999
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,61.903,2000
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,62.241,2001
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,62.556,2002
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,62.834,2003
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,63.097,2004
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,62.416,2005
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,63.624,2006
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,63.807,2007
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,64.002,2008
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,64.206,2009
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,64.378,2010
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,64.659,2011
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,64.883,2012
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,65.129,2013
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,65.374,2014
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,65.641,2015
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,65.943,2016
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,66.223,2017
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,66.481,2018
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,66.729,2019
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,65.701,2020
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,65.773,2021
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,67.417,2022
+PAK,Pakistan,le,Life Expectancy at Birth (years),HDI,Human Development Index,67.649,2023
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,60.845,1990
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,60.9,1991
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,60.854,1992
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,60.826,1993
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,60.933,1994
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,61.031,1995
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,61.278,1996
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,61.552,1997
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,62.035,1998
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,62.503,1999
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,62.936,2000
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,63.335,2001
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,63.726,2002
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,64.106,2003
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,64.514,2004
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,63.926,2005
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,65.459,2006
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,65.867,2007
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,66.227,2008
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,66.491,2009
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,66.746,2010
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,67.033,2011
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,67.283,2012
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,67.533,2013
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,67.817,2014
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,68.086,2015
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,68.396,2016
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,68.674,2017
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,68.938,2018
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,69.2,2019
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,68.447,2020
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,68.299,2021
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,69.928,2022
+PAK,Pakistan,le_f,"Life Expectancy at Birth, female (years)",GDI,Gender Development Index,70.163,2023
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,58.833,1990
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,59.031,1991
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,59.282,1992
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,59.49,1993
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,59.608,1994
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,59.659,1995
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,59.799,1996
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,59.854,1997
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,60.383,1998
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,60.731,1999
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,61.03,2000
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,61.311,2001
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,61.557,2002
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,61.741,2003
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,61.875,2004
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,61.115,2005
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,62.038,2006
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,62.028,2007
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,62.076,2008
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,62.221,2009
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,62.316,2010
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,62.581,2011
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,62.774,2012
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,63.004,2013
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,63.209,2014
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,63.463,2015
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,63.751,2016
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,64.021,2017
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,64.264,2018
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,64.493,2019
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,63.281,2020
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,63.486,2021
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,65.115,2022
+PAK,Pakistan,le_m,"Life Expectancy at Birth, male (years)",GDI,Gender Development Index,65.332,2023
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,11.31,1990
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,13.96,1991
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,13.96,1992
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,14.32,1993
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,14.73,1994
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,12.67,1995
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,13.82,1996
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,14.97,1997
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,15.27,1998
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,15.77,1999
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,16.26,2000
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,16.25,2001
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,16.24,2002
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,17.1,2003
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,17.96,2004
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,15.71,2005
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,19.09,2006
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,19.47,2007
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,19.98,2008
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,21.05,2009
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,22.07,2010
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,22.38,2011
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,20.96,2012
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,22.88,2013
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,23.22,2014
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,24.22,2015
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,22.57,2016
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,22.21,2017
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,21.86,2018
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,23.52,2019
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,24.03,2020
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,24.53,2021
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,25.04,2022
+PAK,Pakistan,lfpr_f,"Labour force participation rate, female (% ages 15 and older)",GII,Gender Inequality Index,25.04,2023
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,84.89,1990
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,83.53,1991
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,83.53,1992
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,82.27,1993
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,82.59,1994
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,82.29,1995
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,82.68,1996
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,83.06,1997
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,82.47,1998
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,82.82,1999
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,83.17,2000
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,82.95,2001
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,82.73,2002
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,82.73,2003
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,82.72,2004
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,76.59,2005
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,80.09,2006
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,79.93,2007
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,79.38,2008
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,79,2009
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,78.79,2010
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,78.63,2011
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,77.35,2012
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,79.25,2013
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,78.66,2014
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,79.73,2015
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,77.09,2016
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,78.72,2017
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,80.35,2018
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,79.85,2019
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,80.26,2020
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,80.67,2021
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,81.08,2022
+PAK,Pakistan,lfpr_m,"Labour force participation rate, male (% ages 15 and older)",GII,Gender Inequality Index,81.08,2023
+PAK,Pakistan,loss,Overall loss (%),IHDI,Inequality-adjusted Human Development Index,36,2010
+PAK,Pakistan,loss,Overall loss (%),IHDI,Inequality-adjusted Human Development Index,35.516,2011
+PAK,Pakistan,loss,Overall loss (%),IHDI,Inequality-adjusted Human Development Index,35.236,2012
+PAK,Pakistan,loss,Overall loss (%),IHDI,Inequality-adjusted Human Development Index,35.156,2013
+PAK,Pakistan,loss,Overall loss (%),IHDI,Inequality-adjusted Human Development Index,35.057,2014
+PAK,Pakistan,loss,Overall loss (%),IHDI,Inequality-adjusted Human Development Index,34.725,2015
+PAK,Pakistan,loss,Overall loss (%),IHDI,Inequality-adjusted Human Development Index,34.953,2016
+PAK,Pakistan,loss,Overall loss (%),IHDI,Inequality-adjusted Human Development Index,34.637,2017
+PAK,Pakistan,loss,Overall loss (%),IHDI,Inequality-adjusted Human Development Index,34.387,2018
+PAK,Pakistan,loss,Overall loss (%),IHDI,Inequality-adjusted Human Development Index,33.704,2019
+PAK,Pakistan,loss,Overall loss (%),IHDI,Inequality-adjusted Human Development Index,33.396,2020
+PAK,Pakistan,loss,Overall loss (%),IHDI,Inequality-adjusted Human Development Index,33.333,2021
+PAK,Pakistan,loss,Overall loss (%),IHDI,Inequality-adjusted Human Development Index,33.088,2022
+PAK,Pakistan,loss,Overall loss (%),IHDI,Inequality-adjusted Human Development Index,33.088,2023
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.431,1990
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.429,1991
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.432,1992
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.51,1993
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.478,1994
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.544,1995
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.493,1996
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.464,1997
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.564,1998
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.592,1999
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.426,2000
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.279,2001
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.294,2002
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.214,2003
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.504,2004
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.660,2005
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.923,2006
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,3.198,2007
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,3.056,2008
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.959,2009
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.816,2010
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,3.052,2011
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,2.994,2012
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,3.112,2013
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,3.187,2014
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,3.348,2015
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,3.721,2016
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,3.895,2017
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,3.785,2018
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,3.811,2019
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,3.899,2020
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,4.069,2021
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,4.111,2022
+PAK,Pakistan,mf,Material footprint per capita (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,3.937,2023
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,356.228,1990
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,360.700,1991
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,414.196,1992
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,457.442,1993
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,462.912,1994
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,484.248,1995
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,464.834,1996
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,445.206,1997
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,428.940,1998
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,390.913,1999
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,387.371,2000
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,373.350,2001
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,358.776,2002
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,348.824,2003
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,333.673,2004
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,300.751,2005
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,269.812,2006
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,253.228,2007
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,240.697,2008
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,242.797,2009
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,230.485,2010
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,216.528,2011
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,215.966,2012
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,206.116,2013
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,209.744,2014
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,187.444,2015
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,188.011,2016
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,176.623,2017
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,177.728,2018
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,179.268,2019
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,154.164,2020
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,154.164,2021
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,154.164,2022
+PAK,Pakistan,mmr,"Maternal Mortality Ratio (deaths per 100,000 live births)",GII,Gender Inequality Index,154.164,2023
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,104.425,1990
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,101.484,1991
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,98.279,1992
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,97.543,1993
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,94.434,1994
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,88.234,1995
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,86.583,1996
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,82.819,1997
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,81.051,1998
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,79.332,1999
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,76.597,2000
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,72.66,2001
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,69.189,2002
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,67.159,2003
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,64.181,2004
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,60.998,2005
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,58.675,2006
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,58.053,2007
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,57.112,2008
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,56.456,2009
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,55.615,2010
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,52.28,2011
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,51.486,2012
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,50.896,2013
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,49.784,2014
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,48.676,2015
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,47.516,2016
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,47.145,2017
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,46.499,2018
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,45.589,2019
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,44.572,2020
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,43.372,2021
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,42.298,2022
+PAK,Pakistan,abr,"Adolescent Birth Rate (births per 1,000 women ages 15-19)",GII,Gender Inequality Index,41.095,2023
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.588,1990
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.566,1991
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.588,1992
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.615,1993
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.650,1994
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.628,1995
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.682,1996
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.664,1997
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.665,1998
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.664,1999
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.673,2000
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.662,2001
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.692,2002
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.704,2003
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.761,2004
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.766,2005
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.809,2006
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.867,2007
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.834,2008
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.818,2009
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.793,2010
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.779,2011
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.765,2012
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.740,2013
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.752,2014
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.714,2015
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.834,2016
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,1.009,2017
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.957,2018
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.930,2019
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,1.016,2020
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,1.071,2021
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.949,2022
+PAK,Pakistan,co2_prod,Carbon dioxide emissions per capita (production) (tonnes),PHDI,Planetary pressures–adjusted Human Development Index,0.834,2023
+PAK,Pakistan,coef_ineq,Coefficient of human inequality,IHDI,Inequality-adjusted Human Development Index,35.511,2010
+PAK,Pakistan,coef_ineq,Coefficient of human inequality,IHDI,Inequality-adjusted Human Development Index,35.095,2011
+PAK,Pakistan,coef_ineq,Coefficient of human inequality,IHDI,Inequality-adjusted Human Development Index,34.905,2012
+PAK,Pakistan,coef_ineq,Coefficient of human inequality,IHDI,Inequality-adjusted Human Development Index,34.763,2013
+PAK,Pakistan,coef_ineq,Coefficient of human inequality,IHDI,Inequality-adjusted Human Development Index,34.544,2014
+PAK,Pakistan,coef_ineq,Coefficient of human inequality,IHDI,Inequality-adjusted Human Development Index,34.391,2015
+PAK,Pakistan,coef_ineq,Coefficient of human inequality,IHDI,Inequality-adjusted Human Development Index,34.612,2016
+PAK,Pakistan,coef_ineq,Coefficient of human inequality,IHDI,Inequality-adjusted Human Development Index,34.160,2017
+PAK,Pakistan,coef_ineq,Coefficient of human inequality,IHDI,Inequality-adjusted Human Development Index,33.935,2018
+PAK,Pakistan,coef_ineq,Coefficient of human inequality,IHDI,Inequality-adjusted Human Development Index,33.307,2019
+PAK,Pakistan,coef_ineq,Coefficient of human inequality,IHDI,Inequality-adjusted Human Development Index,33.037,2020
+PAK,Pakistan,coef_ineq,Coefficient of human inequality,IHDI,Inequality-adjusted Human Development Index,32.909,2021
+PAK,Pakistan,coef_ineq,Coefficient of human inequality,IHDI,Inequality-adjusted Human Development Index,32.730,2022
+PAK,Pakistan,coef_ineq,Coefficient of human inequality,IHDI,Inequality-adjusted Human Development Index,32.575,2023
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,2.316,1990
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,2.416,1991
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,2.516,1992
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,2.615,1993
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,2.715,1994
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,2.814,1995
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,2.916,1996
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,3.018,1997
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,3.119,1998
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,3.221,1999
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,3.322,2000
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,3.574,2001
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,3.826,2002
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.078,2003
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.330,2004
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.582,2005
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.570,2006
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.550,2007
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.530,2008
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.520,2009
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.650,2010
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.790,2011
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.880,2012
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.960,2013
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,5.160,2014
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,5.147,2015
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,5.133,2016
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,5.120,2017
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.770,2018
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.540,2019
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.427,2020
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.317,2021
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.317,2022
+PAK,Pakistan,mys,Mean Years of Schooling (years),HDI,Human Development Index,4.317,2023
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,1.033,1990
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,1.117,1991
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,1.200,1992
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,1.283,1993
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,1.366,1994
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,1.449,1995
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,1.542,1996
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,1.635,1997
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,1.728,1998
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,1.822,1999
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,1.915,2000
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,2.118,2001
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,2.320,2002
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,2.523,2003
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,2.725,2004
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,2.928,2005
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,2.920,2006
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,2.900,2007
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,2.880,2008
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,2.880,2009
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,2.970,2010
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,3.110,2011
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,3.440,2012
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,3.540,2013
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,3.760,2014
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,3.807,2015
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,3.853,2016
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,3.900,2017
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,3.620,2018
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,3.900,2019
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,3.933,2020
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,3.966,2021
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,3.966,2022
+PAK,Pakistan,mys_f,"Mean Years of Schooling, female (years)",GDI,Gender Development Index,3.966,2023
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,3.639,1990
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,3.726,1991
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,3.813,1992
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,3.900,1993
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,3.987,1994
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,4.074,1995
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,4.183,1996
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,4.292,1997
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,4.402,1998
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,4.511,1999
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,4.620,2000
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,4.923,2001
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,5.227,2002
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,5.530,2003
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,5.833,2004
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,6.136,2005
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,6.100,2006
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,6.070,2007
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,6.040,2008
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,6.030,2009
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,6.170,2010
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,6.350,2011
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,6.260,2012
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,6.310,2013
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,6.5,2014
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,6.460,2015
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,6.420,2016
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,6.380,2017
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,5.941,2018
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,5.040,2019
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,4.799,2020
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,4.570,2021
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,4.570,2022
+PAK,Pakistan,mys_m,"Mean Years of Schooling, male (years)",GDI,Gender Development Index,4.570,2023
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,116.156,1990
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,120.060,1991
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,123.547,1992
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,127.020,1993
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,130.748,1994
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,134.582,1995
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,138.557,1996
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,142.532,1997
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,146.522,1998
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,150.565,1999
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,154.879,2000
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,159.271,2001
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,163.223,2002
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,167.110,2003
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,171.286,2004
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,175.453,2005
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,179.683,2006
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,184.493,2007
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,189.499,2008
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,194.377,2009
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,199.239,2010
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,203.746,2011
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,207.667,2012
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,211.074,2013
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,214.265,2014
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,217.291,2015
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,220.139,2016
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,223.274,2017
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,226.929,2018
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,230.801,2019
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,235.002,2020
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,239.478,2021
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,243.701,2022
+PAK,Pakistan,pop_total,"Population, total (millions)",OTHER,Additional Indicators,247.504,2023
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,2.632,1990
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,2.632,1991
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,2.632,1992
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,2.632,1993
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,2.632,1994
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,2.632,1995
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,2.632,1996
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,2.632,1997
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,1.974,1998
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,1.974,1999
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,1.974,2000
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,1.974,2001
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,1.974,2002
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,20.814,2003
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,20.588,2004
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,20.588,2005
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,20.362,2006
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,20.136,2007
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,21.233,2008
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,21.041,2009
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,21.041,2010
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,21.267,2011
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,21.076,2012
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,19.672,2013
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,19.672,2014
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,20.045,2015
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,20.045,2016
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,20.045,2017
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,20,2018
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,20,2019
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,19.955,2020
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,19.910,2021
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,20.136,2022
+PAK,Pakistan,pr_f,"Share of seats in parliament, female (% held by women)",GII,Gender Inequality Index,20.136,2023
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,97.368,1990
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,97.368,1991
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,97.368,1992
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,97.368,1993
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,97.368,1994
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,97.368,1995
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,97.368,1996
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,97.368,1997
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,98.026,1998
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,98.026,1999
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,98.026,2000
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,98.026,2001
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,98.026,2002
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,79.186,2003
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,79.412,2004
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,79.412,2005
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,79.638,2006
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,79.864,2007
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,78.767,2008
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,78.959,2009
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,78.959,2010
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,78.733,2011
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,78.924,2012
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,80.328,2013
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,80.328,2014
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,79.955,2015
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,79.955,2016
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,79.955,2017
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,80,2018
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,80,2019
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,80.045,2020
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,80.090,2021
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,79.864,2022
+PAK,Pakistan,pr_m,"Share of seats in parliament, male (% held by men)",GII,Gender Inequality Index,79.864,2023
+PAK,Pakistan,rankdiff_hdi_phdi,Difference from HDI rank,PHDI,Planetary pressures–adjusted Human Development Index,2,2023
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,6.909,1990
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,7.498,1991
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,8.087,1992
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,8.675,1993
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,9.264,1994
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,9.853,1995
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,10.454,1996
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,11.054,1997
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,11.655,1998
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,12.256,1999
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,12.857,2000
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,14.273,2001
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,15.688,2002
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,17.104,2003
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,18.520,2004
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,19.936,2005
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,19.910,2006
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,19.920,2007
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,19.930,2008
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,19.780,2009
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,20.680,2010
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,19.310,2011
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,24.370,2012
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,25.220,2013
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,26.970,2014
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,24.542,2015
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,26.056,2016
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,27.570,2017
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,27.626,2018
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,27.683,2019
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,27.739,2020
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,27.795,2021
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,27.795,2022
+PAK,Pakistan,se_f,"Population with at least some secondary education, female (% ages 25 and older)",GII,Gender Inequality Index,27.795,2023
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,26.472,1990
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,27.092,1991
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,27.713,1992
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,28.333,1993
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,28.954,1994
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,29.574,1995
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,30.298,1996
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,31.021,1997
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,31.745,1998
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,32.468,1999
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,33.192,2000
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,35.418,2001
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,37.644,2002
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,39.870,2003
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,42.095,2004
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,44.321,2005
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,44.040,2006
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,43.985,2007
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,43.930,2008
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,43.620,2009
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,44.910,2010
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,46.470,2011
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,45.130,2012
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,45.210,2013
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,47.260,2014
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,45.431,2015
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,45.546,2016
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,45.660,2017
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,46.347,2018
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,47.033,2019
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,47.720,2020
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,48.407,2021
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,48.407,2022
+PAK,Pakistan,se_m,"Population with at least some secondary education, male (% ages 25 and older)",GII,Gender Inequality Index,48.407,2023
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,1.768,1990
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,1.75,1991
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,1.728,1992
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,1.716,1993
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,1.699,1994
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,1.928,1995
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,1.905,1996
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,1.896,1997
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,1.878,1998
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,1.856,1999
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,1.835,2000
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,1.806,2001
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,1.778,2002
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,1.747,2003
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,1.907,2004
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,1.875,2005
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.045,2006
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.424,2007
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.218,2008
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.213,2009
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2,2010
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.183,2011
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.165,2012
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.148,2013
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.299,2014
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.277,2015
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.617,2016
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.793,2017
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.788,2018
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.778,2019
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.799,2020
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.980,2021
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.941,2022
+PAK,Pakistan,diff_hdi_phdi,Difference from HDI value (%),PHDI,Planetary pressures–adjusted Human Development Index,2.757,2023
+PAK,Pakistan,mpi_value,MPI Value (Range: 0 to 1),MPI,Multidimensional Poverty Index,0.198,2018
+PAK,Pakistan,mpi_headcount,MPI Headcount (%),MPI,Multidimensional Poverty Index,38.3,2018
+PAK,Pakistan,mpi_intensity,MPI Intensity (%),MPI,Multidimensional Poverty Index,51.7,2018
+PAK,Pakistan,nutrition,Contribution of Nutrition to MPI (%),MPI,Multidimensional Poverty Index,22.683,2018
+PAK,Pakistan,child_mortality,Contribution of Child mortality to MPI (%),MPI,Multidimensional Poverty Index,4.936,2018
+PAK,Pakistan,years_of_schooling,Contribution of Years of schooling to MPI (%),MPI,Multidimensional Poverty Index,20.866,2018
+PAK,Pakistan,school_attendance,Contribution of School attendance to MPI (%),MPI,Multidimensional Poverty Index,20.448,2018
+PAK,Pakistan,cooking_fuel,Contribution of Cooking fuel to MPI (%),MPI,Multidimensional Poverty Index,8.755,2018
+PAK,Pakistan,sanitation,Contribution of Sanitation to MPI (%),MPI,Multidimensional Poverty Index,6.077,2018
+PAK,Pakistan,drinking_water,Contribution of Drinking water to MPI (%),MPI,Multidimensional Poverty Index,2.226,2018
+PAK,Pakistan,electricity,Contribution of Electricity to MPI (%),MPI,Multidimensional Poverty Index,2.001,2018
+PAK,Pakistan,assets,Contribution of Assets to MPI (%),MPI,Multidimensional Poverty Index,3.420,2018
+PAK,Pakistan,housing,Contribution of Housing to MPI (%),MPI,Multidimensional Poverty Index,8.587,2018
