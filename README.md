@@ -2,7 +2,7 @@
 
 This repository contains successive versions of a district-level Climate Migration Risk Index (CMRI) for Pakistan. The analysis combines hazard, exposure and vulnerability indicators to produce a composite score for 160 Admin-2 districts.
 
-The repository preserves the project history and working files. **The published index should be treated as an exploratory, indicator-based assessment.** The current repository does not contain a complete, independently verified reconstruction of every raw indicator and every modelling decision.
+The repository preserves the project history and working files. **The current index should be treated as an exploratory, indicator-based assessment.** The current repository does not contain a complete, independently verified reconstruction of every raw indicator and every modelling decision.
 
 ## Repository structure
 
