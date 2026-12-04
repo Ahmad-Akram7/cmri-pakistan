@@ -1,48 +1,54 @@
-# CMRI — Climate Migration Risk Index for Pakistan's 160 Districts
+# Climate Migration Risk Index for Pakistan (CMRI)
 
-This repository documents the construction of a district-level Climate Migration
-Risk Index (CMRI) for Pakistan's 160 Admin-2 districts, built from hazard,
-exposure and vulnerability indicators.
+This repository contains successive versions of a district-level Climate Migration Risk Index (CMRI) for Pakistan. The analysis combines hazard, exposure and vulnerability indicators to produce a composite score for 160 Admin-2 districts.
 
-## Contents
+The repository preserves the project history and working files. **The current index should be treated as an exploratory, indicator-based assessment.** The current repository does not contain a complete, independently verified reconstruction of every raw indicator and every modelling decision.
 
-- `v1/` — Initial data (2026-07 / 08): QGIS project, raw GeoTIFF rasters
-  (cropland, drought, flood, slope, temperature), processed outputs.
-- `v2/` — LaTeX manuscript (2026-08 / 10): `main.tex`, compiled paper PDF,
-  `build_charts.py` / `build_maps.py`, processed CSVs, figure PNGs.
-- `v3/` — Final version (2026-10): 160-district `Processed.csv`,
-  `CMRI_Analysis_data.gpkg` / `.qgz` GeoPackage, 15 figures at 300 dpi,
-  manuscript PDFs, and `Figure_generation_summary.md` with all recomputed
-  checks.
+## Repository structure
 
-## Key results (from `v3/Processed.csv`)
+| Directory | Contents |
+|---|---|
+| `v1/` | Early GIS project files, source data and initial processed outputs. |
+| `v2/` | Expanded raw-data archive, metadata and source notes, processed datasets, project files, figures and manuscript materials. |
+| `v3/` | Current 160-district dataset, QGIS project and GeoPackage, 15 manuscript figures, figure-generation scripts, audit notes and manuscript PDFs. |
 
-- CMRI mean = 0.476, median = 0.466 (across 160 districts)
+For the current analysis, start with the [v3 guide](v3/README.md).
+
+## Current v3 results
+
+The values below are calculated from `v3/Processed.csv` and recorded in the figure-generation audit:
+
+- Districts: 160
+- Mean CMRI: 0.476381
+- Median CMRI: 0.466454
 - Risk classes: Very Low 4, Low 16, Moderate 64, High 52, Very High 24
-- Highest-risk districts: Jaffarabad, Jacobabad, Kashmore, Vehari, Sohbatpur,
-  Chiniot, Hafizabad, Mandi Bahauddin, Nankana Sahib, Sargodha, Tando Muhammad
-  Khan, Mianwali, Pakpattan, Lodhran, Nasirabad
-- Boundaries: Pakistan Admin-2 polygons (OCHA/HDX), CRS EPSG:4326, mapped in
-  EPSG:32642 (UTM 42N)
+- Highest-scoring districts include Jaffarabad, Jacobabad, Kashmore, Vehari and Sohbatpur.
 
-## Reproducing the figures
+The index is a relative composite score. It should not be interpreted as a measured probability of migration, a forecast of future displacement, or proof that migration has occurred.
 
-Statistical charts (11 PNGs), from `v3/`:
+## Reproducing v3 figures
 
-```bash
-python build_charts.py Processed.csv --output-dir figures --overwrite
-```
+The v3 directory contains two separate workflows:
 
-Requirements: `pandas>=2.0`, `numpy>=1.24`, `matplotlib>=3.6` (plus optional
-`seaborn`, `scipy`).
+1. **Statistical charts:** Python, Pandas, NumPy and Matplotlib. See [v3/README.md](v3/README.md#statistical-figures).
+2. **Choropleth maps:** PyQGIS with QGIS 3.44. See [v3/QGIS_manual.md](v3/QGIS_manual.md).
 
-Maps (4 choropleth PNGs) are generated in QGIS 3.44 via `v3/build_maps.py`
-(run inside the QGIS Python console, or with `qgis_process`).
+The map script is a PyQGIS script. It cannot be executed as an arbitrary script through `qgis_process`. Run it from the QGIS Python console or the QGIS Python environment.
 
-## Repository notes
+## Important research limitations
 
-- Commit history is ordered chronologically (v1 → v2 → v3) to reflect the
-  project's evolution.
-- Large binary inputs (raw rasters, geodatabase, compiled PDFs) are kept in the
-  repo for full reproducibility; total size is about 550 MB. Use Git LFS if you
-  need a slimmer clone.
+The figure-generation audit documents checks on the 160-row dataset, district joins, component arithmetic, correlations and figure exports. It also records limitations that remain open:
+
+- The v3 CSV values were plotted as supplied; the raw indicator units and the full construction of the composite index were not independently reconstructed during figure generation.
+- The boundary source attribution is recorded as OCHA/HDX, but its licence and provenance were not independently reverified for the v3 map run.
+- The compiled manuscript PDFs were not checked against every final figure during the figure-generation pass.
+
+Read the audit before using the results: [v3/Figure_generation_summary.md](v3/Figure_generation_summary.md).
+
+## Data and attribution
+
+Consult the metadata and source notes in `v2/1.Raw/Metadata/` and the source files in `v2/1.Raw/` before reusing the indicators or boundary data. Retain the original data-provider attribution and comply with each source's licence and terms. The presence of a file in this repository does not itself establish permission for unrestricted redistribution.
+
+## Citation and contact
+
+If you use the dataset, scripts or figures, cite the associated research manuscript and identify the repository version and access date. The manuscript files currently stored in `v3/` are working research outputs; check for a formally published version before citing them as a publication.
