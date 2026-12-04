@@ -4,10 +4,11 @@ District-level Climate Migration Risk Index (CMRI) for Pakistan, 160 districts.
 
 ## Key figures
 
-| CMRI score distribution | CMRI choropleth map |
-|---|---|
-| ![Figure 1: District CMRI distribution](figures/Figure_1.png) | ![Figure 5: CMRI map](figures/Figure5_CMRI_Map.png) |
-| ![Figure 14: Correlation heatmap](figures/Figure_14_Correlation_Heatmap.png) | ![Figure 15: CMRI vs components](figures/Figure_15_CMRI_vs_Components.png) |
+| CMRI score distribution | CMRI choropleth map | Correlation heatmap |
+|---|---|---|
+| ![Figure 1: District CMRI score distribution](figures/Figure_1.png) | ![Figure 5: CMRI choropleth map](figures/Figure5_CMRI_Map.png) | ![Figure 14: Pearson correlation heatmap](figures/Figure_14_Correlation_Heatmap.png) |
+| Risk class counts | Provincial mean CMRI | CMRI vs components |
+| ![Figure 2: Risk class distribution](figures/Figure_2.png) | ![Figure 3: Provincial mean CMRI](figures/Figure_3.png) | ![Figure 15: CMRI vs components](figures/Figure_15_CMRI_vs_Components.png) |
 
 All 15 figures live in `figures/` at 300 dpi; see `docs/Figure_generation_summary.md` for the full inventory and verification checks.
 
