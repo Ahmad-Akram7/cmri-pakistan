@@ -10,9 +10,9 @@ from pathlib import Path
 from qgis.core import *
 from qgis.PyQt.QtCore import Qt,QVariant
 from qgis.PyQt.QtGui import QColor,QFont
-CSV_DEFAULT=r'/media/ghost/New Volume/Professional/PAPERS/CMRI Paper/v3/Processed.csv'
-BOUNDARY_DEFAULT=r'/media/ghost/New Volume/Professional/PAPERS/CMRI Paper/CMRI PAPER v2/2.Processed/CMRI_Results.gpkg'
-OUT_DEFAULT=r'/media/ghost/New Volume/Professional/PAPERS/CMRI Paper/CMRI PAPER v2/3.Project'
+CSV_DEFAULT=r'data/Processed.csv'
+BOUNDARY_DEFAULT=r'data/CMRI_Analysis_data.gpkg'  # verify this holds the Admin-2 boundary layer
+OUT_DEFAULT=r'figures'
 # Download/extract Admin-2 polygons if not using the existing project geometry:
 # https://data.humdata.org/dataset/pakistan-administrative-level-0-1-2-and-3-boundary-polygons-lines-and-central-places
 
