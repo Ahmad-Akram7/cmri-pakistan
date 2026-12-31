@@ -1,0 +1,123 @@
+schema_version: 1
+project: CMRI-Pakistan
+release: v4-overhaul-in-progress
+accessed_date: 2026-12-31
+repository:
+  url: https://github.com/Ahmad-Akram7/cmri-pakistan
+  baseline_branch: main
+  baseline_commit: 24625e2a55afe6d034160e32938219a22997e842
+  working_branch: overhaul/v4
+  baseline_tag: not_created
+  note: >-
+    The GitHub repository API was used for this initial inspection. Git blob
+    identifiers are SHA-1 object IDs and are not substitutes for SHA-256
+    hashes of downloaded file bytes. Complete baseline SHA-256 manifest
+    remains blocked until the repository is processed in a local checkout.
+
+datasets:
+  - id: legacy_ocha_admin2
+    provider: OCHA Field Information Services Section
+    title: Pakistan - Subnational Administrative Boundaries
+    canonical_dataset_url: https://data.humdata.org/dataset/a64d1ff2-7158-48c7-887d-6af69ce21906
+    snapshot_valid_on: 2022-09-09
+    snapshot_version: v01
+    licence: CC BY-IGO (to be verified against archived snapshot metadata)
+    local_repository_path: v2/1.Raw/Shapefiles/OCHA/pak_admin2.shp
+    sha256: null
+    sha256_status: pending_local_byte_hash
+    processing_code: pending
+    role: legacy_boundary_snapshot
+
+  - id: legacy_worldpop_2020
+    provider: WorldPop
+    title: Pakistan population density, 2020, 1 km, UN-adjusted
+    canonical_dataset_url: https://hub.worldpop.org/
+    version_or_date: 2020
+    licence: CC BY 4.0 (verify exact product terms)
+    local_repository_path: v2/1.Raw/pak_pd_2020_1km_UNadj.tif
+    sha256: null
+    sha256_status: pending_local_byte_hash
+    processing_code: pending
+    role: legacy_population_input
+    known_issue: Negative district means; inspect nodata before reuse.
+
+  - id: legacy_rwi_pakistan
+    provider: Meta AI for Good / University of California, Berkeley
+    title: Relative Wealth Index for Pakistan
+    canonical_dataset_url: https://data.humdata.org/dataset/relative-wealth-index
+    distribution_mirror: https://github.com/worldbank/RWI
+    version_or_date: 2020-era RWI product; exact file version pending
+    licence: CC BY-NC 4.0 (confirm against the exact archived dataset record)
+    local_repository_path: v2/1.Raw/WorldBank_RWI/PAK_relative_wealth_index.tif
+    sha256: null
+    sha256_status: pending_local_byte_hash
+    processing_code: pending
+    role: legacy_wealth_input
+    citation:
+      authors: Chi, G.; Fang, H.; Chatterjee, S.; Blumenstock, J. E.
+      year: 2022
+      journal: Proceedings of the National Academy of Sciences
+      volume: 119
+      issue: 3
+      article: e2113658119
+      doi: 10.1073/pnas.2113658119
+    known_issue: Raw district means and pixel coverage/error fields are absent from v3 output.
+
+  - id: legacy_drought_raster
+    provider: undocumented in current repository metadata
+    title: Legacy Pakistan drought frequency raster
+    canonical_dataset_url: null
+    version_or_date: unknown
+    licence: unknown
+    local_repository_path: v2/1.Raw/PAK_drought_frequency.tif
+    sha256: null
+    sha256_status: pending_local_byte_hash
+    processing_code: undocumented
+    role: legacy_input_not_approved_for_v4
+
+  - id: legacy_flood_raster
+    provider: undocumented in current repository metadata
+    title: Legacy Pakistan flood frequency raster
+    canonical_dataset_url: null
+    version_or_date: unknown
+    licence: unknown
+    local_repository_path: v2/1.Raw/PAK_flood_frequency.tif
+    sha256: null
+    sha256_status: pending_local_byte_hash
+    processing_code: undocumented
+    role: legacy_input_not_approved_for_v4
+
+  - id: legacy_temperature_raster
+    provider: undocumented in current repository metadata
+    title: Legacy Pakistan temperature trend raster
+    canonical_dataset_url: null
+    version_or_date: unknown
+    licence: unknown
+    local_repository_path: v2/1.Raw/PAK_temp_trend.tif
+    sha256: null
+    sha256_status: pending_local_byte_hash
+    processing_code: undocumented
+    role: legacy_input_not_approved_for_v4
+
+  - id: legacy_cropland_raster
+    provider: undocumented in current repository metadata
+    title: Legacy Pakistan cropland mask
+    canonical_dataset_url: null
+    version_or_date: unknown
+    licence: unknown
+    local_repository_path: v2/1.Raw/PAK_cropland_mask.tif
+    sha256: null
+    sha256_status: pending_local_byte_hash
+    processing_code: undocumented
+    role: legacy_input_not_approved_for_v4
+
+provenance_policy:
+  required_fields:
+    - provider
+    - exact_url
+    - version_or_date
+    - access_date
+    - licence
+    - sha256
+    - processing_code
+  rule: Do not promote a dataset to v4 production inputs while required fields are unresolved.
